@@ -10,8 +10,8 @@
 
 # цикли
 # Цикл For
-# for i in range(-5, 16, 5):
-#     print("El: ", i)
+for i in range(-5, 16, 1):
+    print("El: ", i)
 
 # word = 'Some text'
 # for i in word:
@@ -121,5 +121,5 @@
 
 # x = 23; num = 0 if x > 10 else 11; print(num)
 
-name = "Johny"
-print('Hi, %s' % name)
+# name = "Johny"
+# print('Hi, %s' % name)
