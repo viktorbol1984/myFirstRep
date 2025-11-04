@@ -10,8 +10,11 @@
 
 # цикли
 # Цикл For
-for i in range(-5, 16, 1):
-    print("El: ", i)
+# i = "ф"
+# print(i)
+# for i in range(2, 5, 1):
+#     print("El: ", i)
+# print(i)
 
 # word = 'Some text'
 # for i in word:
