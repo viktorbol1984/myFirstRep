@@ -23,7 +23,7 @@
 
 # a = 10
 # while a > 0: 
-#     a -= 1св
+#     a -= 1
 #     if a == 0: 
 #         print("found")
 #         break
@@ -124,5 +124,8 @@
 
 # x = 23; num = 0 if x > 10 else 11; print(num)
 
-# name = "Johny"
+# name = "Viktor" # тут может біть ваша реклама
 # print('Hi, %s' % name)
+
+# тестовое ответвление
+
